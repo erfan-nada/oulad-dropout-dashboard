@@ -1,0 +1,4 @@
+version,attribute,accuracy,balanced_accuracy,recall,f1,equalized_odds_difference,demographic_parity_difference
+Original,imd_group,0.746,0.714,0.58,0.635,0.215,0.224
+Without protected attributes,imd_group,0.741,0.709,0.572,0.627,0.144,0.182
+ThresholdOptimizer (equalized odds),imd_group,0.724,0.715,0.675,0.651,0.221,0.166

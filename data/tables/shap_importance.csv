@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+Average score,0.7736
+Submission rate,0.5426
+Module FFF,0.3212
+Module GGG,0.295
+Active days,0.29
+Late submissions,0.2641
+Days since last activity,0.2096
+Education level,0.1903
+Different resources used,0.1894
+Module DDD,0.1613
+Clicks in last 14 days,0.1306
+IMD band (deprivation),0.1212
+Clicks: subpage,0.1017
+Assessments due so far,0.0954
+Module BBB,0.0917

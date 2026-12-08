@@ -1,0 +1,10 @@
+table,step,rows_or_values_affected
+assessments,missing deadline -> last day of the module,11
+studentInfo,remove repeated enrolments,0
+studentInfo,fix IMD labels written without % (10-20 -> 10-20%),3516
+studentInfo,missing IMD band kept as 'Unknown' (filled in the features),1111
+studentRegistration,missing registration day -> median (-58),45
+studentAssessment,remove repeated submissions,0
+studentAssessment,missing scores kept empty (ignored in averages),173
+studentVle,"merge repeated (student, resource, day) rows, clicks added up",2195960
+studentVle,cap extreme click counts at the 99.9th percentile (6977),0

@@ -1,0 +1,7 @@
+day,split,students,at_risk,at_risk_rate,majority_baseline_accuracy
+30,train,18263,8335,0.456,0.544
+30,test,9203,3746,0.407,0.593
+60,train,17543,7615,0.434,0.566
+60,test,8818,3361,0.381,0.619
+90,train,17029,7101,0.417,0.583
+90,test,8533,3076,0.36,0.64

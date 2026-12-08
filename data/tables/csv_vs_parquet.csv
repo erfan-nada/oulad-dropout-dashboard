@@ -1,0 +1,4 @@
+approach,seconds,speedup_vs_csv
+A  CSV file,16.759455680847168,1.0
+B  Parquet (Bronze),0.9051876068115234,18.5
+C  Parquet partitioned by module (Silver),0.578798770904541,29.0

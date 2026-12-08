@@ -1,0 +1,14 @@
+feature,correlation_with_label
+mean_score,-0.424
+submission_rate,-0.385
+active_days,-0.327
+total_clicks,-0.241
+clicks_last_14_days,-0.225
+clicks_before_start,-0.158
+education_num,-0.138
+imd_num,-0.122
+age_band_num,-0.063
+late_submissions,0.044
+studied_credits,0.063
+num_of_prev_attempts,0.125
+days_since_last_activity,0.343
